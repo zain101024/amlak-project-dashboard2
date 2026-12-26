@@ -1,0 +1,10 @@
+{
+  "name": "amlak-project-dashboard2",
+  "version": "0.1.0",
+  "description": "Arabic and English CSV reconciliation and project cost analysis, offline",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "./core.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}

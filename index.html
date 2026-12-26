@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>أملاك | Amlak</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+  <strong><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 32V19l8-4v17zm12 0V12l8-4v24zm12 0V5l8-4v31z" fill="currentColor"/></svg>أملاك <small>AMLAK</small></strong>
+  <div class="row"><span id="local"></span><button id="lang"></button></div>
+</div></header>
+<main>
+  <nav><button id="bankTab"></button><button id="projectTab"></button></nav>
+  <section class="top"><div><h1 id="title"></h1><p id="sub"></p></div><button id="export"></button></section>
+  <section id="metrics" aria-live="polite"></section>
+  <section class="panel">
+    <div class="row tool"><h2 id="inputTitle"></h2><span id="origin"></span><button id="demo"></button></div>
+    <div id="imports">
+      <label><span id="bankLabel"></span><input type="file" accept=".csv,.tsv,.txt" id="bank"></label>
+      <label><span id="bookLabel"></span><input type="file" accept=".csv,.tsv,.txt" id="book"></label>
+      <label><span id="projectLabel"></span><input type="file" accept=".csv,.tsv,.txt" id="project"></label>
+    </div>
+    <div class="row tool"><small id="hint"></small><button id="run"></button></div>
+    <p id="error" role="alert"></p>
+  </section>
+  <section class="panel results">
+    <div class="row tool"><h2 id="detail"></h2><input type="search" id="search" maxlength="100"><select id="filter"></select></div>
+    <div class="scroll" tabindex="0"><table><thead id="head"></thead><tbody id="data"></tbody></table></div>
+    <div class="row pager"><button id="prev"></button><span id="count"></span><button id="next"></button></div>
+  </section>
+  <footer id="foot"></footer>
+</main>
+<script src="core.js"></script><script src="sample.js"></script><script src="app.js"></script>
+</body></html>
